@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Python Cache Files
+_pycache_/
+*.pyc
+
+# Vector Database
+vectorstore/
+
+# Environment Variables and API Keys
+.env
+
+# Testing and Personal Documents
+data/
